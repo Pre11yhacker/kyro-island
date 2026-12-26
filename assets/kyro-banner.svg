@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="30" y1="0" x2="1160" y2="360" gradientUnits="userSpaceOnUse"><stop stop-color="#0B0B12"/><stop offset="1" stop-color="#171126"/></linearGradient>
+    <linearGradient id="accent" x1="250" y1="65" x2="890" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#C4A5FF"/><stop offset=".52" stop-color="#8B5CF6"/><stop offset="1" stop-color="#6D28D9"/></linearGradient>
+    <linearGradient id="island" x1="760" y1="80" x2="1040" y2="265" gradientUnits="userSpaceOnUse"><stop stop-color="#282038"/><stop offset="1" stop-color="#111019"/></linearGradient>
+    <filter id="glow" x="620" y="12" width="570" height="340" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="25"/></filter>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <circle cx="930" cy="170" r="155" fill="#8B5CF6" opacity=".22" filter="url(#glow)"/>
+  <path d="M0 292C180 250 270 344 455 302s270-78 420-42 230 45 325 5v95H0v-68Z" fill="#211638" opacity=".38"/>
+  <g opacity=".18" stroke="#A78BFA"><path d="M0 70H1200M0 140H1200M0 210H1200M0 280H1200"/><path d="M120 0V360M240 0V360M360 0V360M480 0V360M600 0V360M720 0V360M840 0V360M960 0V360M1080 0V360"/></g>
+  <g transform="translate(760 70)">
+    <rect x="0" y="0" width="300" height="210" rx="34" fill="#8B5CF6" opacity=".18"/>
+    <rect x="8" y="8" width="284" height="194" rx="29" fill="url(#island)" stroke="#594477" stroke-width="1.5"/>
+    <rect x="28" y="26" width="248" height="48" rx="16" fill="#0B0A10" stroke="#40344F"/>
+    <circle cx="52" cy="50" r="8" fill="#A78BFA"/>
+    <rect x="70" y="43" width="88" height="6" rx="3" fill="#E9DFFF" opacity=".9"/>
+    <rect x="70" y="55" width="58" height="4" rx="2" fill="#9B8BAF"/>
+    <rect x="238" y="43" width="20" height="14" rx="5" fill="#8B5CF6" opacity=".8"/>
+    <rect x="28" y="88" width="112" height="86" rx="17" fill="#211A2D" stroke="#4D3B66"/>
+    <path d="M48 143c8-20 15-20 23 0s15 20 23 0 15-20 23 0" stroke="#BDA0FF" stroke-width="3" stroke-linecap="round"/>
+    <rect x="157" y="88" width="119" height="86" rx="17" fill="#211A2D" stroke="#4D3B66"/>
+    <circle cx="216" cy="119" r="16" stroke="#BDA0FF" stroke-width="3"/>
+    <path d="M216 108v12l9 5" stroke="#BDA0FF" stroke-width="2.5" stroke-linecap="round"/>
+    <rect x="188" y="146" width="56" height="5" rx="2.5" fill="#BDA0FF" opacity=".75"/>
+  </g>
+  <g transform="translate(92 86)">
+    <rect width="54" height="54" rx="17" fill="#8B5CF6"/>
+    <path d="M14 28c0-7.7 6.3-14 14-14h8v8h-8a6 6 0 1 0 6 6v-2h8v2c0 7.7-6.3 14-14 14s-14-6.3-14-14Z" fill="white"/>
+  </g>
+  <text x="92" y="190" fill="#F7F2FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="66" font-weight="750" letter-spacing="-2">Kyro Island</text>
+  <text x="96" y="230" fill="#B8A9CC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="22" letter-spacing=".3">A customizable island for your Windows desktop.</text>
+  <rect x="96" y="264" width="112" height="30" rx="15" fill="#2B1D42" stroke="#7652A8"/>
+  <text x="152" y="284" text-anchor="middle" fill="#D9C5FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">WINDOWS</text>
+  <rect x="218" y="264" width="94" height="30" rx="15" fill="#2B1D42" stroke="#7652A8"/>
+  <text x="265" y="284" text-anchor="middle" fill="#D9C5FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">.NET 10</text>
+  <rect x="322" y="264" width="104" height="30" rx="15" fill="#2B1D42" stroke="#7652A8"/>
+  <text x="374" y="284" text-anchor="middle" fill="#D9C5FF" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="650">PLUGINS</text>
+</svg>
