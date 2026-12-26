@@ -7,11 +7,7 @@
     Media controls, useful widgets, themes and a plugin system — gathered in one compact experience.
   </p>
 
-  <p>
-    <img src="https://img.shields.io/badge/platform-Windows-8B5CF6?style=flat-square&logo=windows&logoColor=white" alt="Windows">
-    <img src="https://img.shields.io/badge/.NET-10-8B5CF6?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10">
-    <img src="https://img.shields.io/badge/architecture-x64-8B5CF6?style=flat-square" alt="x64">
-    <img src="https://img.shields.io/badge/license-MIT-8B5CF6?style=flat-square" alt="MIT License">
+  
   </p>
 
   <p>
@@ -225,8 +221,4 @@ Kyro Island is distributed under the **MIT License**. See [LICENSE](LICENSE) for
 
 ---
 
-<div align="center">
-  <sub>Built for a calmer, more useful Windows desktop.</sub><br>
-  <a href="https://github.com/Pre11yhacker/kyro-island">Kyro Island</a> ·
-  <a href="https://github.com/Pre11yhacker/kyro-island/issues">Report an issue</a>
 </div>
